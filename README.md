@@ -6,9 +6,9 @@ I got this job by shipping, not by presenting. That is still how I work.
 
 ## What I spend my time on
 
-**Agentic AI in production.** I own the strategy and architecture for AI agents that handle demand capture, supplier sourcing, driver coordination, collections, and customer support. The numbers I watch: 85% of inbound inquiries automated, 30% faster supplier sourcing, 8,600+ AI-assisted onboardings, 28% fewer operational escalations.
+**Agentic AI in production.** I own the strategy and architecture for our named agents, EVA, Fatima, and Sara, which handle demand capture, supplier sourcing, driver coordination, collections, and customer support. Built with LLM orchestration and AI-assisted development. The numbers I watch: 85% of inbound inquiries automated, 30% faster supplier sourcing, 8,600+ AI-assisted onboardings, 28% fewer operational escalations.
 
-**Marketplaces and platform.** The TruKKer Partner App, a supplier and driver marketplace with digital procurement, bidding, and multi-currency ledgers. Logisty, a 0 to 1 B2C moving platform built with Dubai's RTA. And the unified logistics ERP underneath both.
+**Marketplaces and platform.** The TruKKer Partner App, a supplier and driver marketplace with digital procurement, bidding, and multi-currency ledgers. Logisty, a 0 to 1 B2C moving platform built with Dubai's RTA. Procure Co, an AI-powered procurement platform conceived and built from zero. And the unified logistics ERP underneath them all.
 
 **The money rails.** Milestone-based carrier settlements, digital wallets, multi-currency payments, and compliant e-invoicing across Saudi Arabia (ZATCA), Turkey (Uyumsoft), and Kazakhstan (1C). Our FinOps program took DSO from 145 days to 95.
 
